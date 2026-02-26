@@ -6,7 +6,7 @@
 
 ## Description
 
-JobLens is a self-hosted, automated job curation system. It runs a daily Apache Airflow pipeline that pulls fresh job listings from Google Jobs, filters out irrelevant roles, scores each listing against your résumé using OpenAI's GPT, and presents only the top matches in a clean Streamlit dashboard — so you spend time applying, not hunting.
+JobLens is a self-hosted, automated job curation system. It runs a daily Apache Airflow pipeline that pulls fresh job listings from Google Jobs, filters out irrelevant roles, scores each listing against your résumé using OpenAI's GPT, and presents only the top matches in a clean Streamlit dashboard , so you spend time applying, not hunting.
 
 ---
 
@@ -14,7 +14,7 @@ JobLens is a self-hosted, automated job curation system. It runs a daily Apache 
 
 Job searching is noisy. Scrolling through dozens of listings that are either too senior, off-target, or already stale is exhausting and demoralising.
 
-I wanted something that would do the boring part for me: pull the listings, discard the junk, and show up each morning with a ranked shortlist tailored to *my* résumé — not a generic one.
+I wanted something that would do the boring part for me: pull the listings, discard the junk, and show up each morning with a ranked shortlist tailored to *my* résumé , not a generic one.
 
 Every tool I found either required a paid subscription or returned results so broad they were useless. So I built JobLens: a pipeline that runs on my machine overnight, applies an ATS-grade AI evaluation against my actual CV, and presents the results filtered to a minimum match score I control. Now my morning job-search session is 15 minutes of focused action instead of an hour of aimless browsing.
 
