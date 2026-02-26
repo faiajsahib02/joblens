@@ -85,7 +85,7 @@ Open **http://localhost:8501** to browse your AI-matched jobs.
 
 ---
 
-## 📖 Usage
+##  Usage
 
 ### Pipeline Overview
 
