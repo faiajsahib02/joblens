@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Environment variables (NEVER commit real keys)
+.env
+*.env
+!.env.example
+
+# Airflow logs and metadata
+logs/
+airflow.db
+airflow.cfg
+airflow_settings.yaml
+
+# Docker
+.dockerignore
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets / credentials
+*.pem
+*.key
+secrets/
