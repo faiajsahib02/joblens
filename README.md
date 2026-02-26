@@ -1,16 +1,16 @@
-# 🔍 JobLens
+# JobLens
 
 **An AI-powered job intelligence pipeline that scrapes, scores, and surfaces only the listings worth your attention.**
 
 ---
 
-## 📖 Description
+## Description
 
 JobLens is a self-hosted, automated job curation system. It runs a daily Apache Airflow pipeline that pulls fresh job listings from Google Jobs, filters out irrelevant roles, scores each listing against your résumé using OpenAI's GPT, and presents only the top matches in a clean Streamlit dashboard — so you spend time applying, not hunting.
 
 ---
 
-## 💡 Motivation
+##  Motivation
 
 Job searching is noisy. Scrolling through dozens of listings that are either too senior, off-target, or already stale is exhausting and demoralising.
 
@@ -20,7 +20,7 @@ Every tool I found either required a paid subscription or returned results so br
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -118,9 +118,9 @@ DATE_FILTER = "date_posted:week"   # or "date_posted:month", or "" for all-time
 ### Dashboard Controls
 
 - **Minimum AI Match Score** slider — only shows jobs at or above your threshold (default 80%)
-- **✅ Applied** button — marks a job as Applied in the database
-- **❌ Ignore** button — marks a job as Ignored so it won't appear again
-- **🤖 AI ATS Report** expander — shows the full GPT evaluation breakdown per listing
+- ** Applied** button — marks a job as Applied in the database
+- ** Ignore** button — marks a job as Ignored so it won't appear again
+- ** AI ATS Report** expander — shows the full GPT evaluation breakdown per listing
 
 ### Resetting the Database
 
@@ -132,7 +132,7 @@ python clear_db.py
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 ### Clone the repo
 
@@ -162,7 +162,7 @@ Fork the repository, create a feature branch, and open a Pull Request against `m
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
