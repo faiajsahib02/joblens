@@ -175,6 +175,4 @@ Fork the repository, create a feature branch, and open a Pull Request against `m
 
 ---
 
-## ⚠️ Disclaimer
 
-This project uses the Airflow default credentials (`airflow`/`airflow`) which are intentional for **local development only**. Do not expose this stack to the public internet without changing all passwords and secrets.
